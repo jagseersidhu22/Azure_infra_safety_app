@@ -8,12 +8,7 @@ terraform{
 
     required_version = ">= 1.5.0"
 
-      backend "azurerm" {
-    resource_group_name  = "imigrant-help"
-    storage_account_name = "jagseerstg123"
-    container_name       = "cotainertf"
-    key                  = "dev.terraform.tfstate"
-  }
+      backend "azurerm" {}
 
 }
 
