@@ -29,5 +29,5 @@ stages:
               backendAzureRmContainerName: 'cotainertf'
               backendAzureRmKey: 'dev.safetyapp.terraform.tfstate'
 
-              #init and install
+              #init and install1
       
