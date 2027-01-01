@@ -28,4 +28,6 @@ stages:
               backendAzureRmStorageAccountName: 'jagseerstg123'
               backendAzureRmContainerName: 'cotainertf'
               backendAzureRmKey: 'dev.safetyapp.terraform.tfstate'
+
+              #init and install
       
