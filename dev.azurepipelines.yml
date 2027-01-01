@@ -1,0 +1,31 @@
+
+trigger:
+ branches:
+   include:
+     - feature/dev/101
+
+pool:
+  name: 'hp_pc_jagseer'
+
+stages:
+  - stage: Terraform_insatll & init
+    jobs:
+      - job: install
+        steps:
+        - task: TerraformInstaller@1
+          displayName: terraform install & Init
+          inputs:
+            terraformVersion: 'latest'
+
+        - task: TerraformTask@5
+          inputs:
+              provider: 'azurerm'
+              command: 'init'
+              workingDirectory: '$(System.DefaultWorkingDirectory)\Enviornment\Dev'
+              backendServiceArm: 'sp_azure'
+              backendAzureRmOverrideSubscriptionID: '68091150-801e-4498-8be2-e5d4bcf9919c'
+              backendAzureRmResourceGroupName: 'imigrant-help'
+              backendAzureRmStorageAccountName: 'jagseerstg123'
+              backendAzureRmContainerName: 'cotainertf'
+              backendAzureRmKey: 'dev.terraform.tfstate'
+      
