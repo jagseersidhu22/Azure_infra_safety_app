@@ -26,6 +26,6 @@ stages:
               backendAzureRmOverrideSubscriptionID: '68091150-801e-4498-8be2-e5d4bcf9919c'
               backendAzureRmResourceGroupName: 'imigrant-help'
               backendAzureRmStorageAccountName: 'jagseerstg123'
-              backendAzureRmContainerName: 'cotainertf'
+              backendAzureRmContainerName: 'cotainertfs'
               backendAzureRmKey: 'dev.terraform.tfstate'
       
