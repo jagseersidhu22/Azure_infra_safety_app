@@ -8,7 +8,7 @@ pool:
   name: 'hp_pc_jagseer'
 
 stages:
-  - stage: Terraform_insatll & init
+  - stage: Terraform_install_init
     jobs:
       - job: install
         steps:
